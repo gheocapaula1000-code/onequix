@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /doc/
+Disallow: /grazie/
+
+Sitemap: https://onequix.com/sitemap.xml
