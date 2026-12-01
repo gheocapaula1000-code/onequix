@@ -1,24 +1,19 @@
 {
-  "id": "/app/",
-  "name": "OneQuix – App per artigiani",
+  "name": "OneQuix",
   "short_name": "OneQuix",
-  "description": "Dal video al lavoro fatto: preventivo dal tuo listino, lavoro anche offline, fattura e WhatsApp.",
+  "description": "Ricette verificate per i comandi rapidi di iPhone e le routine di Android.",
   "lang": "it",
-  "dir": "ltr",
-  "start_url": "/app/?source=pwa",
+  "start_url": "/ricette",
   "scope": "/",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#FFFBF5",
+  "display_override": ["standalone", "minimal-ui"],
   "theme_color": "#0a3f35",
-  "categories": ["business", "productivity"],
+  "background_color": "#FAF8F3",
+  "id": "/",
   "icons": [
-    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ],
-  "shortcuts": [
-    { "name": "Nuova richiesta", "short_name": "Richiesta", "url": "/app/#/richiesta/nuova", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Oggi", "short_name": "Oggi", "url": "/app/#/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
