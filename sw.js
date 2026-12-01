@@ -1,5 +1,5 @@
 /* OneQuix service worker (guida-v1). Replaces any previous cache on this origin. */
-const CACHE = "onequix-guida-v1";
+const CACHE = "onequix-guida-v2";
 const OFFLINE_URL = "/offline.html";
 const SHELL = ["/", "/offline.html", "/manifest.webmanifest", "/favicon.ico", "/favicon.png", "/apple-touch-icon.png", "/icon-192.png", "/icon-512.png", "/version.json", "/og-image.png"];
 const STATIC_RE = /\.(?:js|css|png|svg|ico|woff2|webp|webmanifest|xml|txt|json)$/i;

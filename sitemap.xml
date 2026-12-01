@@ -14,6 +14,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://onequix.com/"/>
   </url>
   <url>
+    <loc>https://onequix.com/pronti</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://onequix.com/pronti"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onequix.com/en/pronti"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onequix.com/pronti"/>
+  </url>
+  <url>
+    <loc>https://onequix.com/en/pronti</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://onequix.com/pronti"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onequix.com/en/pronti"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onequix.com/pronti"/>
+  </url>
+  <url>
+    <loc>https://onequix.com/dimmi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://onequix.com/dimmi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onequix.com/en/dimmi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onequix.com/dimmi"/>
+  </url>
+  <url>
+    <loc>https://onequix.com/en/dimmi</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://onequix.com/dimmi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onequix.com/en/dimmi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onequix.com/dimmi"/>
+  </url>
+  <url>
     <loc>https://onequix.com/ricette</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://onequix.com/ricette"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://onequix.com/en/ricette"/>
